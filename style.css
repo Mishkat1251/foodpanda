@@ -1,0 +1,673 @@
+/* Body section */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+
+/* Top banner (Pink) */
+.header {
+  background-color: #ff2b85;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Always on top */
+}
+
+/* Top Header / Navbar */
+.top-bar,
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 50px;   /* yeh pink banner ki height ke hisaab se adjust hoga */
+  z-index: 999;
+}
+
+.header .btn {
+  background-color: #ff2b85;
+  color: white;
+  border: 3px solid white;
+  padding: 20px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bolder;
+  font-size: 18px;
+}
+
+.header .btn:hover{
+    background-color: rgb(207, 170, 176);
+    color: black;
+}
+
+/* Navbar */
+.navbar {
+   display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 45px 40px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: #ff2b85;
+  font-size: 28px;
+}
+.logo span {
+  color: black;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login {
+  background-color: white;
+  border: 1px solid #ff2b85;
+  color: #ff2b85;
+}
+
+.signup {
+  background-color: #ff2b85;
+  color: white;
+}
+
+
+/* --- Top Header --- */
+.left .logo {
+  width: 210px;
+}
+
+.center .location {
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login-btn {
+  background-color: white;
+  border: 1px solid #555;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.signup-btn {
+  background-color: #e21b70;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.signup-btn:hover {
+  background-color: #c01760;
+}
+.lang {
+  font-size: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Dropdown arrow shape */
+.arrow {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid #333;
+  margin-top: 2px;
+}
+
+.lang, .cart {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* --- Bottom Menu --- */
+.menu-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  padding: 20px;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 110px; /* navbar ke niche */
+  z-index: 998;
+}
+
+.menu-bar a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.menu-bar a:hover {
+  color: #e21b70;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 80px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-box .locate {
+  background-color: #eee;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-box .find {
+  background-color: #ff2b85;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 300px;
+}
+
+/* --- General Layout --- */
+.landing-page-header {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Search Bar Styling --- */
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: #fff; 
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+    padding: 15px 20px;
+    margin-bottom: 40px; 
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none; 
+    font-size: 1.1rem;
+    padding: 0 10px;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-icon {
+    width: 24px;
+    height: 24px;
+    color: #999; 
+    margin-right: 10px;
+}
+
+.promo-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(235, 135, 150) ;
+    border-radius: 15px; 
+    padding: 50px;
+    overflow: hidden; 
+    position: relative; 
+    min-height: 250px;
+}
+
+.promo-text-content {
+    max-width: 50%; 
+    z-index: 10; 
+}
+
+.promo-heading {
+    font-size: 2.2rem;
+    font-weight: 700; 
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.sign-up-button {
+    background-color: rgb(190, 69, 69);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sign-up-button:hover {
+    background-color: #E6005C; 
+}
+
+.promo-image-placeholder {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 45%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: bottom right;
+}
+
+@media (max-width: 768px) {
+    .promo-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .promo-text-content {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .promo-heading {
+        font-size: 1.8rem;
+    }
+
+    .promo-image-placeholder {
+        position: static;
+        height: 150px;
+        width: 100%;
+        order: 3; 
+    }
+} 
+
+.img{
+    height: 300px;
+}
+
+/* --- Section Title --- */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-left: 20px; 
+    margin-left: 290px;
+}
+
+/* --- deal section --- */
+.deals-carousel {
+    display: flex;
+    gap: 25px; 
+    margin-left: 310px;
+}
+
+.section-title-2{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-left: 290px;
+}
+
+/* unlock exlusive section */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fde9ec;
+  padding: 20px 30px;
+  border-radius: 12px;
+  width: 900px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-left: 330px;
+  margin-top: 100px;
+}
+
+.content {
+  flex: 1;
+  margin: 0 30px;
+}
+
+.content h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+.content h2 span {
+  color: #e91e63;
+}
+
+.content p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.button {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.panda img {
+  width: 160px;
+  mix-blend-mode: multiply;
+}
+
+/* all resturent */
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.card-container {
+  display: flex;
+  margin-left: 330px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img {
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.ad-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.discount {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: #e91e63;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.card-body {
+  padding: 12px;
+}
+
+.card-body h3 {
+  font-size: 16px;
+  margin: 0 0 6px;
+  font-weight: bold;
+}
+
+.rating {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.star {
+  color: orange;
+  font-size: 16px;
+  margin-right: 4px;
+}
+
+.card-body p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.details {
+  color: #777;
+  font-size: 13px;
+}
+
+.card-container2 {
+    margin-top: 50px;
+    display: flex;
+    margin-left: 330px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+ 
+.card-container3 {
+    margin-top: 50px;
+    display: flex;
+    margin-left: 330px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.heading{
+    margin-left: 300px;
+    font-weight: bold;
+    margin-top: 100px;
+}
+
+.para{
+    font-size: 16px;
+    line-height: 25px;
+    margin-left: 310px;
+}
+
+/* footer section */
+.footer {
+  background: #fafafa;
+  padding: 30px 50px;
+  border-top: 1px solid #ddd;
+}
+
+.footer .copyright {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 200px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.footer-links .col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #0a0a0a;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: #e91e63;
+}
+ 
+.logo1{
+    height: 50px;
+    margin-left: 850px;
+    margin-top: 50px;
+}
+
+.logo2{
+    height: 50px ;
+    margin-top: 50px;
+}
+
+.main{
+    display: flex;
+    margin-top: 100px;
+}
+
+.logo-a{
+  width: 210px;
+}
+
+.logo-b{
+  width: 210px;
+  margin-left: 100px;
+  margin-top: 40px;
+}
+
+.main1{
+    background: #faf4f4;
+}
+
+/* ----------------- Responsive CSS ------------------- */
+@media (max-width: 1024px) {
+  .navbar, .menu-bar, .hero, .banner, .card-container, .card-container2, .card-container3 {
+    margin-left: 0;
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-title, .section-title-2, .heading, .para {
+    margin-left: 0;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .banner {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .hero-img img {
+    width: 100%;
+    max-width: 250px;
+  }
+  .search-box input {
+    width: 100%;
+  }
+  .menu-bar {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .card {
+    width: 100%;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 10px;
+  }
+  .menu-bar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero-text h1 {
+    font-size: 20px;
+  }
+  .promo-heading {
+    font-size: 1.5rem;
+  }
+  .footer-links {
+    gap: 50px;
+  }
+  .logo1, .logo2 {
+    margin: auto;
+  }
+}
